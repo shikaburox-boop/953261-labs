@@ -92,10 +92,18 @@ export function averageOrder(orders, menu) {
 
 }
 
+// Custom function — filter + map
+export function itemsWithTag(menu, tag) {
+  return menu
+    .filter((item) => item.tags.includes(tag))
+    .map((item) => item.name);
+}
+
 // ───────────── Stretch (optional) ─────────────
 
 // Task 9 — return the NAME of the item with the highest total quantity sold.
 export function bestSeller(orders, menu) {
+  return 
   // TODO
 }
 
