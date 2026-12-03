@@ -3,8 +3,6 @@
 // base is "" in the browser (same server), and "http://localhost:<port>" in the tests.
 // Rule: use await, not .then().
 
-import { get } from "node:http";
-
 // Task 1 — fetch a URL and return the parsed JSON.
 //   If the server answers with an error status (404, 500…), throw new Error(`HTTP ${status}`).
 //   Hint: two awaits. res.ok is false for 404 and 500.
@@ -52,4 +50,11 @@ export const WEATHER_URL =
 
 export async function getWeather() {
   // TODO Task 8
+  const data = await getJSON(WEATHER_URL);
+  const { temperature_2m, relative_humidity_2m, time } = data.current;
+  return {
+    temperature: temperature_2m,
+    humidity: relative_humidity_2m,
+    time,
+  };
 }
