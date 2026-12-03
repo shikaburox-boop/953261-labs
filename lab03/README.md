@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Keattisak Namnaul_ |
+| **Nickname** | _Ball_ |
+| **Student ID** | _692115006_ |
 | **Section** | 701 |
 
 ## How to run
@@ -28,6 +28,12 @@ _Add a screenshot of your page with the weather line: save it as `screenshot.png
 
 _Write 2–3 sentences in your own words: why does `fetch` need `await` twice? What does your page show while it waits, and when it fails?_
 
+first await waits for the server to respond and the second await waits for the full response, 
+page show "Loading menu…"
+and if it fails it show "Sorry, the menu could not be loaded (${err.message}). Please try again later."
+
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+
+yes, I use Gemini to give me more hint so i can do it by myself easier.
