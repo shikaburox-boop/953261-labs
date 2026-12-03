@@ -9,22 +9,41 @@ export function escapeHtml(text) {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#39;");
+
 }
 
 // Task 5 — one menu item as a card. Use destructuring, a template literal and escapeHtml(name).
 //   <li class="card" data-id="D01"><h3>Thai Iced Tea</h3><p>45 THB</p></li>
 //   sold out: class "card sold-out" and the text "50 THB · sold out"
 export function menuCard(item) {
+  const { id, name, price, soldOut, available } = item;
+
+  const isSoldOut = Boolean(soldOut) || available === false;
+
+  const cardClass = isSoldOut ? "card sold-out" : "card";
+  const priceText = isSoldOut ? `${price} THB · sold out` : `${price} THB`;
+
+  return `<li class="${cardClass}" data-id="${escapeHtml(id)}"><h3>${escapeHtml(name)}</h3><p>${priceText}</p></li>`;
   // TODO Task 5
 }
 
 // Task 6 — all cards as ONE string. An empty array gives <li class="empty">No items found</li>
 //   Hint: map, then join. Which separator?
 export function menuList(items) {
+ if (items.length === 0) {
+    return '<li class="empty">No items found</li>';
+  }
+
+  return items.map(menuCard).join("");
   // TODO Task 6
 }
 
 // Task 7 — "all" returns the whole menu; "drink", "food" or "dessert" returns only that category.
 export function filterMenu(menu, category) {
+  if (category === "all") {
+    return menu;
+  }
+
+  return menu.filter((item) => item.category === category);
   // TODO Task 7
 }
