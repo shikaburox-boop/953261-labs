@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Keattisak Namnual_ |
+| **Nickname** | _Ball_ |
+| **Student ID** | _692115006_ |
 | **Section** | 701 |
 
 ## How to run
@@ -34,6 +34,12 @@ _Order two items on your page and take a screenshot: save it as `screenshot.png`
 
 _Write 2–3 sentences in your own words: what is the difference between 400 and 404? Why are your orders gone after a restart?_
 
+-know how to use express
+-400 mean Bad request and 404 mean not found 
+-Because all data are stored in ram or temporary 
+
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+
+-I use AI to help me explain task and give me more hints.
