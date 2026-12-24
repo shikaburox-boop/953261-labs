@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _keattisak Namnual_ |
+| **Nickname** | _Ball_ |
+| **Student ID** | _692115006_ |
 | **Section** | 701 |
 
 ## How to run
@@ -33,6 +33,10 @@ _Take a screenshot of your /menu page: save it as `screenshot.png` in lab05 and 
 
 _Write 2–3 sentences in your own words: what is the difference between `<% %>`, `<%= %>` and `<%- %>`? Why do we use partials?_
 
+<%= %> shows a value , <% %> runs code, shows nothing its for Logic and <%- %> shows raw HTML only for include 
+
 ## AI-use statement
 
 _Did you use an AI tool in this lab? If yes, which one and for what. If no, write "No AI tools used."_
+
+i use ai to explain task and give me more hint.
